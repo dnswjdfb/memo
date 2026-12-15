@@ -10,5 +10,5 @@ public interface memoService2 {
     public List<memoDTO2> select();
     public void delete(int idx);
     public void update(memoDTO2 dto);
-    public memoDTO2 selectId(String id);
+    public memoDTO2 selectByIdx(int idx);
 }
