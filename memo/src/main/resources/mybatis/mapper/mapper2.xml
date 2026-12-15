@@ -13,8 +13,9 @@
         delete from memo2 where idx = #{idx}
     </delete>
 
-    <select id="selectId" resultType="kr.hs.after.memo.dto.memoDTO2">
-        select * from memo2 where id =  #{id}
+    <!-- 권한 확인은 메모 번호 기준: 그 메모에 저장된 id/pw 와 비교한다 -->
+    <select id="selectByIdx" resultType="kr.hs.after.memo.dto.memoDTO2">
+        select * from memo2 where idx = #{idx}
     </select>
 
     <update id="update" parameterType="kr.hs.after.memo.dto.memoDTO2">

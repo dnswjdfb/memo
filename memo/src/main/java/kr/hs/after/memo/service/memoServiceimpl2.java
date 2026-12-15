@@ -33,8 +33,8 @@ public class memoServiceimpl2 implements memoService2{
     }
 
     @Override
-    public memoDTO2 selectId(String id) {
-        return dao.selectId(id);
+    public memoDTO2 selectByIdx(int idx) {
+        return dao.selectByIdx(idx);
     }
 
 
